@@ -109,8 +109,8 @@ python fix_wheat.py                                   # 4. Groundnut to wheat tr
 CUDA_VISIBLE_DEVICES=0 python prithvi_ms_finetune.py  # 5. Prithvi linear probe, logs/prithvi_eval.json
 CUDA_VISIBLE_DEVICES=0 python cross_geo_eval_v2.py    # 6. Cross-geographic transfer
 CUDA_VISIBLE_DEVICES=0 python train_rgb_v2.py         # 7. DensityNet, checkpoints/densitynet_best.pt
-python generate_figures.py                            # 8. Figures 2-5
-python generate_figures_6_7.py                        #    Figures 6-7
+python generate_figures.py                            # 8. Few-shot, training, cross-modal and t-SNE figures
+python generate_figures_6_7.py                        #    SHAP attribution and density-map figures
 ```
 
 Approximate runtimes on a single NVIDIA Tesla T4 (16 GB): `train_mlp_baseline.py` 25 minutes, `few_shot_eval.py` 15 minutes, `gp_uncertainty_head.py` 45 minutes, `prithvi_ms_finetune.py` and `cross_geo_eval_v2.py` about 1 hour each, `train_rgb_v2.py` about 3 hours.
