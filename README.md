@@ -1,10 +1,8 @@
-# Physics-Constrained Few-Shot Multimodal Foundation Models for Cross-Geographic Crop Stress Monitoring
+# Few-Shot Multimodal Foundation Models for Cross-Geographic Crop Stress Monitoring
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/release/python-311/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0-red.svg)](https://pytorch.org/)
-
-Code accompanying the manuscript *Physics-Constrained Few-Shot Multimodal Foundation Models for Cross-Geographic Crop Stress Monitoring: A Multi-Country UAV Benchmark* (in preparation).
 
 **Author:** Sharon Christa, Amity School of Engineering and Technology, Amity University Bengaluru, India. Questions and bug reports: please open an issue on this repository.
 
