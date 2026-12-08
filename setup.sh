@@ -1,7 +1,7 @@
 #!/bin/bash
 # =============================================================================
 # AGRI FOUNDATION — Environment Setup Script
-# Run on: 172.21.1.158 (tyrone-hpc) | User: sharon
+# Run on a Linux GPU server with conda installed
 # Usage: bash setup_env.sh 2>&1 | tee setup_env_log.txt
 # =============================================================================
 

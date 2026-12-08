@@ -8,7 +8,7 @@ separately due to file size. Neither is included in this repository.
 - **Paper:** Kong et al., IEEE TGRS 2025
 - **Parameters:** 9.49M
 - **Checkpoint file:** `10_base_mask95_checkpoint.pt` (105 MB)
-- **Download:** [HyperSL official repository — SEARCH AND ADD URL]
+- **Download:** Kong et al., IEEE TGRS 2025, https://doi.org/10.1109/TGRS.2025.3566205 (obtain the code and checkpoint from the release linked in the paper)
 - **Place at:** `models/hypersl_weights/10_base_mask95_checkpoint.pt`
 - **Also required:** HyperSL source code
   - **Place at:** `models/hypersl_code/`
