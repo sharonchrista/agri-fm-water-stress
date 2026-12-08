@@ -303,7 +303,7 @@ def train(
     weight_decay : L2 regularisation
     embed_dim    : encoder embedding dimension
     num_workers  : DataLoader workers
-    device_id    : GPU index (always 0 on tyrone-hpc)
+    device_id    : GPU index (0 by default)
     save_every   : save checkpoint every N epochs
 
     Returns

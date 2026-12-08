@@ -22,6 +22,12 @@ logs/*.json
 logs/*.csv
 !logs/.gitkeep
 
+# ----- Run logs and third-party weights -----
+*_log.txt
+*_output.txt
+results/
+weights/
+
 # ----- Python -----
 __pycache__/
 *.py[cod]
